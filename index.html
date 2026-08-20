@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Task Management System</h1>
+
+        <div class="task-input">
+    <input type="text" id="taskInput" placeholder="Enter your task">
+
+    <select id="priorityInput">
+        <option value="Low">Low Priority</option>
+        <option value="Medium">Medium Priority</option>
+        <option value="High">High Priority</option>
+    </select>
+
+    <button onclick="addTask()">Add Task</button>
+</div>
+
+<div class="task-stats">
+    <span>Total: <strong id="totalTasks">0</strong></span>
+    <span>Completed: <strong id="completedTasks">0</strong></span>
+    <span>Pending: <strong id="pendingTasks">0</strong></span>
+</div>
+<input type="text" id="searchInput" placeholder="Search tasks..." onkeyup="searchTasks()">
+
+<ul id="taskList"></ul>
+
+        <ul id="taskList"></ul>
+
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>
